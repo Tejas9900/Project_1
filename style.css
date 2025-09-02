@@ -1,0 +1,141 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  background: #8397EC;
+  color: white;
+}
+
+/* Header */
+header {
+  background: #0F1E63;
+  color: white;
+  padding: 1rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  font-size: 1.6rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #a5d6a7;
+}
+
+/* Sections */
+section {
+  padding: 2rem;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  color: #2C4CDF;
+}
+
+/* Gallery */
+.planets {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.planets article {
+  color: #2C4CDF;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  flex: 1 1 300px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.planets article:hover {
+  transform: scale(1.05);
+}
+
+.planets img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.star {
+  
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.star article {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  flex: 1 1 300px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.star article:hover {
+  transform: scale(1.05);
+}
+
+.star img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+#wonders article {
+  background: white;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-left: 5px solid #66bb6a;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  background: #0F1E63;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .gallery {
+    flex-direction: column;
+  }
+}
+
+
+
